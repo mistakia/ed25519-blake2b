@@ -57,6 +57,8 @@ npm run test                 # Mocha
 npm run prebuild             # Cross-platform prebuilds
 ```
 
+**Releasing**: read `README.md` § Release before bumping the version. A publish has operator-side steps on npmjs.com and GitHub that the workflow cannot do.
+
 The vendored `ed25519-donna/` and `blake2/` C sources are committed directly in this repo, not as submodules.
 
 **Governing guidelines**:
