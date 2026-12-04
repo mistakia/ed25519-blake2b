@@ -5,6 +5,10 @@ name: Publish to npm
 # exists, and the publish job waits for approval in the npm-release
 # environment. The trusted publisher on npmjs.com names this file and that
 # environment.
+#
+# The tarball carries a linux-x64 N-API prebuild, built in its own job without
+# the OIDC token, so a host with no compiler loads the binding without
+# building it (node-gyp-build prefers build/, then prebuilds/).
 
 on:
   push:
@@ -47,8 +51,41 @@ jobs:
           esac
           echo "unpublished=${unpublished}" >> "$GITHUB_OUTPUT"
 
-  publish:
+  prebuild:
     needs: check
+    if: needs.check.outputs.unpublished == 'true'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+
+      - name: Install the runtime dependencies the build reads
+        run: npm install --ignore-scripts --omit=dev --no-package-lock --legacy-peer-deps
+
+      - name: Build the linux-x64 N-API prebuild
+        run: npx --yes prebuildify@6.0.1 --napi --strip
+
+      - name: Check the prebuild loads without build/
+        run: |
+          rm -rf build
+          node -e "const b = require('./'); if (b.publicKey(Buffer.alloc(32, 1)).length !== 32) process.exit(1)"
+          ls -la prebuilds/linux-x64/
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: prebuilds
+          path: prebuilds/
+          if-no-files-found: error
+
+  publish:
+    needs: [check, prebuild]
     if: needs.check.outputs.unpublished == 'true'
     runs-on: ubuntu-latest
     environment: npm-release
@@ -73,8 +110,15 @@ jobs:
             exit 1
           fi
 
-      - name: List the tarball contents
-        run: npm pack --dry-run
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: prebuilds
+          path: prebuilds/
+
+      - name: List the tarball contents and require the prebuild in it
+        run: |
+          npm pack --dry-run 2>&1 | tee pack.txt
+          grep -q 'prebuilds/linux-x64/' pack.txt
 
       - name: Publish
         run: npm publish --ignore-scripts --access public

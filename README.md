@@ -12,6 +12,8 @@ yarn add @trashman/ed25519-blake2b
 npm install @trashman/ed25519-blake2b
 ```
 
+The package ships a prebuilt N-API binary for linux-x64, so it installs there without a compiler. On other platforms it builds from source with node-gyp at install.
+
 # Usage
 
 ```js
