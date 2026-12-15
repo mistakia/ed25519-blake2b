@@ -1,0 +1,24 @@
+name: Test
+
+# Runs `yarn verify` on main and on candidate/<machine>, where sync-all stages
+# a commit and publishes it to main once this run is green
+# (user:task/base/publish-only-commits-ci-verified.md).
+on:
+  push:
+    branches: ['main', 'candidate/**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+      - run: yarn install --frozen-lockfile --ignore-scripts
+      - run: yarn verify
