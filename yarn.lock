@@ -261,6 +261,26 @@
     "@jridgewell/resolve-uri" "^3.0.3"
     "@jridgewell/sourcemap-codec" "^1.4.10"
 
+"@noble/curves@2.5.0":
+  version "2.5.0"
+  resolved "https://registry.yarnpkg.com/@noble/curves/-/curves-2.5.0.tgz#ce6cc6fb66e846f7093632fac8428e692004c33f"
+  integrity sha512-5PmvPl+TYtKIANX9oGbLxmwjRI2LDwO4jtu5KdHZxm+jVKpRcs8BGlBj3kZjIPkYnVMyEzEzdSXHtsuhcMuidQ==
+  dependencies:
+    "@noble/hashes" "2.5.0"
+
+"@noble/hashes@2.5.0":
+  version "2.5.0"
+  resolved "https://registry.yarnpkg.com/@noble/hashes/-/hashes-2.5.0.tgz#c427384e9fd0a766ae8861c7576efeb565dc75a2"
+  integrity sha512-SJV8dKyHXdSX3YveupF9LGoP5fzCZVsB0uC9m30zc0b3/K6yElQq4VKAaCnw06yr2/sznoE7FrBBFRVtiUi7nA==
+
+"@noble/post-quantum@0.8.0":
+  version "0.8.0"
+  resolved "https://registry.yarnpkg.com/@noble/post-quantum/-/post-quantum-0.8.0.tgz#531187af573dc2f6e6429bbb7a7c2513d97e7146"
+  integrity sha512-9ce7fJde2iItyW7zUS4GH3d3xhOshmLs9+a7Lv1nKyNELuLs0ylq9+wT6ASuERGjac0wH0MqaNlMcCAJRDYAtw==
+  dependencies:
+    "@noble/curves" "2.5.0"
+    "@noble/hashes" "2.5.0"
+
 "@types/json5@^0.0.29":
   version "0.0.29"
   resolved "https://registry.yarnpkg.com/@types/json5/-/json5-0.0.29.tgz#ee28707ae94e11d2b827bcbe5270bcea7f3e71ee"

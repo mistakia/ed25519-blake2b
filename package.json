@@ -26,6 +26,8 @@
   "devDependencies": {
     "@babel/core": "^7.18.2",
     "@babel/eslint-parser": "^7.18.2",
+    "@noble/hashes": "2.5.0",
+    "@noble/post-quantum": "0.8.0",
     "chai": "^4.3.6",
     "chai-bytes": "^0.1.2",
     "eslint": "^8.12.0",
