@@ -1,0 +1,310 @@
+{
+  "runtime": "node v22.24.0",
+  "host": "base-storage",
+  "platform": "linux x64",
+  "cpu": "AMD EPYC 9355P 32-Core Processor",
+  "logical_cpu_count": 64,
+  "measured_at": "2026-12-24T18:46:51.208Z",
+  "budget_ms": 2000,
+  "results": [
+    {
+      "scheme": "ed25519-blake2b",
+      "public_key_bytes": 32,
+      "signature_bytes": 64,
+      "observed_signature_bytes": {
+        "minimum": 64,
+        "maximum": 64
+      },
+      "sign": {
+        "count": 100352,
+        "batch_size": 1024,
+        "median_us": 19.8,
+        "mean_us": 20.1,
+        "per_second": 49696
+      },
+      "verify": {
+        "count": 71680,
+        "batch_size": 1024,
+        "median_us": 27.7,
+        "mean_us": 28.1,
+        "per_second": 35572
+      }
+    },
+    {
+      "scheme": "ml-dsa-44",
+      "public_key_bytes": 1312,
+      "signature_bytes": 2420,
+      "observed_signature_bytes": {
+        "minimum": 2420,
+        "maximum": 2420
+      },
+      "sign": {
+        "count": 5696,
+        "batch_size": 64,
+        "median_us": 349,
+        "mean_us": 355.6,
+        "per_second": 2812
+      },
+      "verify": {
+        "count": 16640,
+        "batch_size": 256,
+        "median_us": 118.3,
+        "mean_us": 120.7,
+        "per_second": 8285
+      }
+    },
+    {
+      "scheme": "falcon-512",
+      "public_key_bytes": 897,
+      "signature_bytes": 666,
+      "observed_signature_bytes": {
+        "minimum": 649,
+        "maximum": 656
+      },
+      "sign": {
+        "count": 1384,
+        "batch_size": 8,
+        "median_us": 1415.5,
+        "mean_us": 1446.1,
+        "per_second": 692
+      },
+      "verify": {
+        "count": 7424,
+        "batch_size": 128,
+        "median_us": 267.2,
+        "mean_us": 270.7,
+        "per_second": 3694
+      }
+    },
+    {
+      "scheme": "falcon-512-padded",
+      "public_key_bytes": 897,
+      "signature_bytes": 666,
+      "observed_signature_bytes": {
+        "minimum": 666,
+        "maximum": 666
+      },
+      "sign": {
+        "count": 1360,
+        "batch_size": 16,
+        "median_us": 1484.5,
+        "mean_us": 1486,
+        "per_second": 673
+      },
+      "verify": {
+        "count": 6656,
+        "batch_size": 128,
+        "median_us": 299,
+        "mean_us": 301,
+        "per_second": 3322
+      }
+    },
+    {
+      "scheme": "slh-dsa-sha2-128s",
+      "public_key_bytes": 32,
+      "signature_bytes": 7856,
+      "observed_signature_bytes": {
+        "minimum": 7856,
+        "maximum": 7856
+      },
+      "sign": {
+        "count": 5,
+        "batch_size": 1,
+        "median_us": 509987.6,
+        "mean_us": 509817.9,
+        "per_second": 2
+      },
+      "verify": {
+        "count": 3904,
+        "batch_size": 64,
+        "median_us": 498.3,
+        "mean_us": 518.3,
+        "per_second": 1929
+      }
+    },
+    {
+      "scheme": "slh-dsa-sha2-128f",
+      "public_key_bytes": 32,
+      "signature_bytes": 17088,
+      "observed_signature_bytes": {
+        "minimum": 17088,
+        "maximum": 17088
+      },
+      "sign": {
+        "count": 83,
+        "batch_size": 1,
+        "median_us": 23893.6,
+        "mean_us": 24375.7,
+        "per_second": 41
+      },
+      "verify": {
+        "count": 1328,
+        "batch_size": 16,
+        "median_us": 1464.4,
+        "mean_us": 1513.5,
+        "per_second": 661
+      }
+    },
+    {
+      "scheme": "slh-dsa-shake-128s",
+      "public_key_bytes": 32,
+      "signature_bytes": 7856,
+      "observed_signature_bytes": {
+        "minimum": 7856,
+        "maximum": 7856
+      },
+      "sign": {
+        "count": 5,
+        "batch_size": 1,
+        "median_us": 2058184.7,
+        "mean_us": 2044581.7,
+        "per_second": 0
+      },
+      "verify": {
+        "count": 888,
+        "batch_size": 8,
+        "median_us": 2258.9,
+        "mean_us": 2266.8,
+        "per_second": 441
+      }
+    },
+    {
+      "scheme": "slh-dsa-shake-128f",
+      "public_key_bytes": 32,
+      "signature_bytes": 17088,
+      "observed_signature_bytes": {
+        "minimum": 17088,
+        "maximum": 17088
+      },
+      "sign": {
+        "count": 18,
+        "batch_size": 1,
+        "median_us": 110048.8,
+        "mean_us": 111243.2,
+        "per_second": 9
+      },
+      "verify": {
+        "count": 316,
+        "batch_size": 4,
+        "median_us": 6181.1,
+        "mean_us": 6332.6,
+        "per_second": 158
+      }
+    },
+    {
+      "scheme": "wots-w16",
+      "public_key_bytes": 32,
+      "signature_bytes": 560,
+      "observed_signature_bytes": {
+        "minimum": 560,
+        "maximum": 560
+      },
+      "sign": {
+        "count": 7168,
+        "batch_size": 128,
+        "median_us": 256.4,
+        "mean_us": 283.2,
+        "per_second": 3532
+      },
+      "verify": {
+        "count": 10688,
+        "batch_size": 64,
+        "median_us": 179.5,
+        "mean_us": 187.7,
+        "per_second": 5329
+      }
+    },
+    {
+      "scheme": "wots-w256-grind",
+      "public_key_bytes": 32,
+      "signature_bytes": 272,
+      "observed_signature_bytes": {
+        "minimum": 272,
+        "maximum": 272
+      },
+      "sign": {
+        "count": 608,
+        "batch_size": 8,
+        "median_us": 2770.7,
+        "mean_us": 3350,
+        "per_second": 299
+      },
+      "verify": {
+        "count": 944,
+        "batch_size": 16,
+        "median_us": 2057.7,
+        "mean_us": 2121.4,
+        "per_second": 471
+      }
+    },
+    {
+      "scheme": "ed25519-blake2b-js",
+      "public_key_bytes": 32,
+      "signature_bytes": 64,
+      "observed_signature_bytes": {
+        "minimum": 64,
+        "maximum": 64
+      },
+      "sign": {
+        "count": 2976,
+        "batch_size": 32,
+        "median_us": 655.3,
+        "mean_us": 673,
+        "per_second": 1486
+      },
+      "verify": {
+        "count": 1952,
+        "batch_size": 32,
+        "median_us": 1024.9,
+        "mean_us": 1034.6,
+        "per_second": 967
+      }
+    },
+    {
+      "scheme": "wots-w16-js",
+      "public_key_bytes": 32,
+      "signature_bytes": 560,
+      "observed_signature_bytes": {
+        "minimum": 560,
+        "maximum": 560
+      },
+      "sign": {
+        "count": 2752,
+        "batch_size": 64,
+        "median_us": 751.4,
+        "mean_us": 741.1,
+        "per_second": 1349
+      },
+      "verify": {
+        "count": 3392,
+        "batch_size": 64,
+        "median_us": 583.2,
+        "mean_us": 591.4,
+        "per_second": 1691
+      }
+    },
+    {
+      "scheme": "wots-w256-grind-js",
+      "public_key_bytes": 32,
+      "signature_bytes": 272,
+      "observed_signature_bytes": {
+        "minimum": 272,
+        "maximum": 272
+      },
+      "sign": {
+        "count": 264,
+        "batch_size": 8,
+        "median_us": 7567.5,
+        "mean_us": 7671.5,
+        "per_second": 130
+      },
+      "verify": {
+        "count": 344,
+        "batch_size": 4,
+        "median_us": 5950.5,
+        "mean_us": 5877,
+        "per_second": 170
+      }
+    }
+  ]
+}

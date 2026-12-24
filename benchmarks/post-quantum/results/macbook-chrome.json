@@ -1,0 +1,172 @@
+{
+  "runtime": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+  "platform": "MacIntel",
+  "logical_cpu_count": 16,
+  "started_at": "2026-12-24T18:48:51.694Z",
+  "measured_at": "2026-12-24T18:49:11.552Z",
+  "budget_ms": 1000,
+  "results": [
+    {
+      "scheme": "ed25519-blake2b-js",
+      "public_key_bytes": 32,
+      "signature_bytes": 64,
+      "observed_signature_bytes": {
+        "minimum": 64,
+        "maximum": 64
+      },
+      "sign": {
+        "count": 6656,
+        "batch_size": 128,
+        "median_us": 150,
+        "mean_us": 151.1,
+        "per_second": 6618
+      },
+      "verify": {
+        "count": 5888,
+        "batch_size": 128,
+        "median_us": 170.3,
+        "mean_us": 171.1,
+        "per_second": 5844
+      }
+    },
+    {
+      "scheme": "ml-dsa-44",
+      "public_key_bytes": 1312,
+      "signature_bytes": 2420,
+      "observed_signature_bytes": {
+        "minimum": 2420,
+        "maximum": 2420
+      },
+      "sign": {
+        "count": 4032,
+        "batch_size": 64,
+        "median_us": 248.4,
+        "mean_us": 250.1,
+        "per_second": 3998
+      },
+      "verify": {
+        "count": 13312,
+        "batch_size": 512,
+        "median_us": 77.8,
+        "mean_us": 77.8,
+        "per_second": 12857
+      }
+    },
+    {
+      "scheme": "falcon-512",
+      "public_key_bytes": 897,
+      "signature_bytes": 666,
+      "observed_signature_bytes": {
+        "minimum": 651,
+        "maximum": 659
+      },
+      "sign": {
+        "count": 992,
+        "batch_size": 32,
+        "median_us": 1015.6,
+        "mean_us": 1016.9,
+        "per_second": 983
+      },
+      "verify": {
+        "count": 4480,
+        "batch_size": 128,
+        "median_us": 228.1,
+        "mean_us": 229,
+        "per_second": 4367
+      }
+    },
+    {
+      "scheme": "slh-dsa-sha2-128s",
+      "public_key_bytes": 32,
+      "signature_bytes": 7856,
+      "observed_signature_bytes": {
+        "minimum": 7856,
+        "maximum": 7856
+      },
+      "sign": {
+        "count": 5,
+        "batch_size": 1,
+        "median_us": 323800,
+        "mean_us": 324100,
+        "per_second": 3
+      },
+      "verify": {
+        "count": 2880,
+        "batch_size": 64,
+        "median_us": 350,
+        "mean_us": 350.2,
+        "per_second": 2855
+      }
+    },
+    {
+      "scheme": "slh-dsa-sha2-128f",
+      "public_key_bytes": 32,
+      "signature_bytes": 17088,
+      "observed_signature_bytes": {
+        "minimum": 17088,
+        "maximum": 17088
+      },
+      "sign": {
+        "count": 66,
+        "batch_size": 2,
+        "median_us": 15550,
+        "mean_us": 15603,
+        "per_second": 64
+      },
+      "verify": {
+        "count": 1024,
+        "batch_size": 32,
+        "median_us": 993.7,
+        "mean_us": 989.3,
+        "per_second": 1011
+      }
+    },
+    {
+      "scheme": "wots-w16",
+      "public_key_bytes": 32,
+      "signature_bytes": 560,
+      "observed_signature_bytes": {
+        "minimum": 560,
+        "maximum": 560
+      },
+      "sign": {
+        "count": 4352,
+        "batch_size": 128,
+        "median_us": 229.7,
+        "mean_us": 230.7,
+        "per_second": 4335
+      },
+      "verify": {
+        "count": 4864,
+        "batch_size": 128,
+        "median_us": 206.3,
+        "mean_us": 207.2,
+        "per_second": 4826
+      }
+    },
+    {
+      "scheme": "wots-w256-grind",
+      "public_key_bytes": 32,
+      "signature_bytes": 272,
+      "observed_signature_bytes": {
+        "minimum": 272,
+        "maximum": 272
+      },
+      "sign": {
+        "count": 480,
+        "batch_size": 16,
+        "median_us": 2062.5,
+        "mean_us": 2086.3,
+        "per_second": 479
+      },
+      "verify": {
+        "count": 656,
+        "batch_size": 16,
+        "median_us": 1531.3,
+        "mean_us": 1545.3,
+        "per_second": 647
+      }
+    }
+  ],
+  "client_address": "10.27.0.161"
+}

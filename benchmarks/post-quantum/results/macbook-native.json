@@ -1,0 +1,129 @@
+{
+  "runtime": "native",
+  "host": "macbook2025",
+  "platform": "darwin arm64",
+  "cpu": "Apple M4 Max",
+  "logical_cpu_count": 16,
+  "measured_at": "2026-12-24T18:48:51.159Z",
+  "budget_seconds": 3,
+  "results": [
+    {
+      "scheme": "ed25519-blake2b",
+      "public_key_bytes": 32,
+      "signature_bytes": 64,
+      "sign_us": 7.01,
+      "verify_us": 19,
+      "implementation": "ed25519-donna / vendored blake2"
+    },
+    {
+      "scheme": "wots-w16",
+      "public_key_bytes": 32,
+      "signature_bytes": 560,
+      "sign_us": 27.06,
+      "verify_us": 25.21,
+      "implementation": "ed25519-donna / vendored blake2"
+    },
+    {
+      "scheme": "wots-w256-grind",
+      "public_key_bytes": 32,
+      "signature_bytes": 272,
+      "sign_us": 262.1,
+      "verify_us": 187.94,
+      "implementation": "ed25519-donna / vendored blake2"
+    },
+    {
+      "scheme": "ml-dsa-44",
+      "public_key_bytes": 1312,
+      "signature_bytes": 2420,
+      "implementation": "liboqs 0.17.0",
+      "sign_us": 48.185,
+      "verify_us": 19.015
+    },
+    {
+      "scheme": "falcon-512",
+      "public_key_bytes": 897,
+      "signature_bytes": 666,
+      "implementation": "liboqs 0.17.0",
+      "sign_us": 108.179,
+      "verify_us": 16.591
+    },
+    {
+      "scheme": "falcon-512-padded",
+      "public_key_bytes": 897,
+      "signature_bytes": 666,
+      "implementation": "liboqs 0.17.0",
+      "sign_us": 107.565,
+      "verify_us": 16.352
+    },
+    {
+      "scheme": "slh-dsa-sha2-128s",
+      "public_key_bytes": 32,
+      "signature_bytes": 7856,
+      "implementation": "liboqs 0.17.0",
+      "sign_us": 241114.308,
+      "verify_us": 247.284
+    },
+    {
+      "scheme": "slh-dsa-sha2-128f",
+      "public_key_bytes": 32,
+      "signature_bytes": 17088,
+      "implementation": "liboqs 0.17.0",
+      "sign_us": 11586.336,
+      "verify_us": 683.357
+    },
+    {
+      "scheme": "slh-dsa-shake-128s",
+      "public_key_bytes": 32,
+      "signature_bytes": 7856,
+      "implementation": "liboqs 0.17.0",
+      "sign_us": 355458.556,
+      "verify_us": 348.802
+    },
+    {
+      "scheme": "slh-dsa-shake-128f",
+      "public_key_bytes": 32,
+      "signature_bytes": 17088,
+      "implementation": "liboqs 0.17.0",
+      "sign_us": 17041.271,
+      "verify_us": 1008.303
+    }
+  ],
+  "ed25519_batch_verify": [
+    {
+      "batch_size": 1,
+      "per_signature_us": 19.06
+    },
+    {
+      "batch_size": 2,
+      "per_signature_us": 19.06
+    },
+    {
+      "batch_size": 4,
+      "per_signature_us": 17.39
+    },
+    {
+      "batch_size": 8,
+      "per_signature_us": 14.58
+    },
+    {
+      "batch_size": 16,
+      "per_signature_us": 12.99
+    },
+    {
+      "batch_size": 32,
+      "per_signature_us": 12.02
+    },
+    {
+      "batch_size": 64,
+      "per_signature_us": 11.33
+    },
+    {
+      "batch_size": 128,
+      "per_signature_us": 11.3
+    },
+    {
+      "batch_size": 256,
+      "per_signature_us": 11.27
+    }
+  ]
+}
