@@ -1,4 +1,5 @@
 {
+  "packageManager": "yarn@1.22.22",
   "name": "@trashman/ed25519-blake2b",
   "version": "0.0.9",
   "description": "Bindings to ed25519-donna implementation using blake2b",
